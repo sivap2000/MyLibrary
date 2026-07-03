@@ -1,2 +1,2 @@
 # MyLibrary
-A digital library application for storing, organizing, managing, and reading your personal book collection.
+A digital library Mobile application for storing, organizing, managing, and reading your personal book collection.
